@@ -1,2 +1,2 @@
-Welcome to the Intro-to-Digital-Media wiki!
+![](![banner image 1 - copy](https://user-images.githubusercontent.com/31387027/30088305-2db5c1e2-926b-11e7-85b9-c060a76b5088.jpg))Welcome to the Intro-to-Digital-Media wiki!
 Banner image for the digital assignment. 
