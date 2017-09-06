@@ -2,7 +2,7 @@
 
 1.	I started with a picture of my house, taken from my phone, and cropped it to remove the extra portions of the picture. 
 2.	Next, I took the picture of my wife and I purchasing the home and layered it to remove portions of the image using the quick select tool. I then added a vector mask to remove those portions of the image. 
-3.	I blende the images to add translucence and allow for the house the be seen through them.
+3.	I blended the images to add translucence and allow for the house the be seen through them.
 4.	I added the words “Welcome Home” into the foreground.
 5.	I edited the opacity of the picture so that the house was visible through my wife and me.
 6.	I then edited a picture of my dog to remove extra information from that picture using the quick select tool and a vector mask. 
