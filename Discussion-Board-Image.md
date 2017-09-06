@@ -9,7 +9,7 @@
 7.	I made the image of the dog significantly smaller by going to the image pull down menu and selecting image size. I then changed the values to 350X350.
 8.	I selected layer style from the layer pull down menu and I adjusted the distance and size under the inner shadow tab.
 9.	In the Color overlay tab I darkened the picture to an opacity of 19. 
-10.	I placed that layer on to the house in the bottom right corner. 
+10.	I placed that layer on to the house in the bottom right corner by layering the dog onto the original photo.
 
 
 Original Image
